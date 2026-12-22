@@ -284,7 +284,7 @@ if (require.main === module) {
   );
   if (failures.length > 0) {
     console.error(
-      `[ERROR] Prose comments in changed files. Remove them, and fix any code they were covering for (standards/source-comments.md):\n${failures.join('\n')}`
+      `[ERROR] Prose comments in changed files. Remove them, and fix any code they were covering for (Engineering rules in standards/preferences.md):\n${failures.join('\n')}`
     );
     process.exit(1);
   }
