@@ -7,7 +7,6 @@ Describe the app as under development. Never claim it is ready for production. U
 ## Working in this repository
 
 - Preserve ABM values as supplied when copying them from source workbooks into exports. See [Shane's requirements for ABM data](/home/shaneb/vs_code_projects/baker-database-context/working-with-abm-data.md#shanes-requirements).
-- When adding settings, use the existing types and give each one a default, so the app works when it hasn't been set.
 
 ## Where to look
 
