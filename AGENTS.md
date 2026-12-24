@@ -30,4 +30,4 @@ Describe the app as under development. Never claim it is ready for production. U
 
 ## Merging
 
-Merging publishes a release. For a merge without one, include `[skip-release]` in the merge commit message.
+Merging publishes a release unless it only changes `README.md` or `docs/`. For any other merge without one, include `[skip-release]` in the merge commit message.
